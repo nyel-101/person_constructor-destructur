@@ -5,6 +5,7 @@ A project repository for person_constructor-destructur.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `furry/`
 - `fury/`
 - `person_constructor & destructur.py`
